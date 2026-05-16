@@ -26,94 +26,117 @@
  */
 
 const CONFIG = {
-  // ── Recipient Info ────────────────────────────────────────────
+  // ── Info Penerima ─────────────────────────────────────────────
   name: "Nisda",
-  photo: "./img/irene.jpg",       // Place your photo in the img/ folder
-  music: "./music/hbd.mpeg",      // Place your music in the music/ folder
+  photo: "./img/nisda.jpeg",
+  music: "./music/hbd.mpeg",
 
-  // ── Theme Colors ──────────────────────────────────────────────
-  // A toggle button lets the viewer switch between dark & light mode.
+  // ── Warna Tema ────────────────────────────────────────────────
   colors: {
-    primary: "#f472b6",           // Main accent color (rose pink)
-    accent: "#60a5fa",            // Secondary accent color (sky blue)
+    primary: "#f472b6",
+    accent: "#60a5fa",
+
     dark: {
-      background: "#0f172a",      // Slate 900
-      text: "#f1f5f9",            // Slate 100
+      background: "#0f172a",
+      text: "#f1f5f9",
     },
+
     light: {
-      background: "#fafaf9",      // Stone 50
-      text: "#1e293b",            // Slate 800
+      background: "#fafaf9",
+      text: "#1e293b",
     },
   },
 
-  // ── Default Color Mode ────────────────────────────────────────
-  // Options: "dark" or "light"
+  // ── Mode Default ──────────────────────────────────────────────
+  // Pilihan: "dark" atau "light"
   defaultMode: "dark",
 
-  // ── Sections ──────────────────────────────────────────────────
-  // Add, remove, duplicate, or reorder as you wish!
+  // ── Bagian Halaman ────────────────────────────────────────────
   sections: [
+
     {
       type: "greeting",
-      title: "Hi",
-      subtitle: "I really like your name btw!",
+      title: "Hai",
+      subtitle: "Namamu indah untuk diucapkan.",
     },
+
     {
       type: "countdown",
-      from: 3,                    // Countdown from this number
-      goText: "🎉",              // Text shown after countdown ends
+      from: 3,
+      goText: "🎉",
     },
+
     {
       type: "announcement",
-      text: "It's your birthday!! :D",
+      text: "Hari ini adalah harimu ✨",
     },
+
     {
       type: "chatbox",
       message:
-        "Happy birthday to youu!! Wishing you a wonderful year ahead filled with joy, love, and endless happiness!",
-      buttonText: "Send",
+        "Selamat ulang tahun yaa 🌙 Semoga langkahmu selalu menemukan hal-hal baik, dan semoga bahagiamu tumbuh perlahan seperti pagi yang datang tanpa suara.",
+      buttonText: "Kirim",
     },
+
     {
       type: "ideas",
       lines: [
-        "That's what I was going to do.",
-        "But then I stopped.",
-        "I realised, I wanted to do something <strong>special</strong>.",
-        "Because,",
-        "You are Special <span>:)</span>",
+        "Awalnya aku hanya ingin mengucapkan selamat ulang tahun biasa.",
+        "Tapi rasanya terlalu sederhana.",
+        "Lalu aku sadar, aku ingin membuat sesuatu yang sedikit berbeda.",
+        "Karena,",
+        "Beberapa orang memang pantas diingat lebih lama <span>✨</span>",
       ],
-      bigLetters: "SO",
+
+      bigLetters: "UNTUKMU",
     },
+
     {
       type: "quote",
-      text: "The more you praise and celebrate your life, the more there is in life to celebrate.",
-      author: "Oprah Winfrey",
+
+      text:
+        "Ada orang-orang yang hadir seperti hujan di malam hari. Tidak banyak bicara, tapi cukup membuat dunia terasa lebih tenang.",
+
+      author: "Untuk Nisda",
     },
+
     {
       type: "stars",
       count: 40,
     },
+
     {
       type: "balloons",
       count: 25,
     },
+
     {
       type: "profile",
-      wishTitle: "Happy Birthday!",
-      wishText: "May the js.prototypes always be with you! ;)",
+
+      wishTitle: "Selamat Ulang Tahun 🎂",
+
+      wishText:
+        "Semoga semua hal baik menemukan jalan menuju hidupmu. Dan semoga dunia memperlakukanmu dengan lebih lembut tahun ini.",
     },
+
     {
       type: "fireworks",
       count: 24,
     },
+
     {
       type: "confetti",
       count: 9,
     },
+
     {
       type: "closing",
-      text: "Okay, now come back and tell me if you liked it.",
-      replayText: "Or click, if you want to watch it again.",
+
+      text:
+        "Terima kasih sudah sampai di akhir halaman kecil ini 🌙",
+
+      replayText:
+        "Klik lagi kalau ingin mengulang semuanya dari awal ✨",
     },
   ],
 };
